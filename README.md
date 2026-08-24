@@ -5,8 +5,6 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=samiullah772" alt="samiullah772" /></a> </p>
 
-//- 🌱 I’m currently working in Culyte as a **Flutter Developer**
-
 - 💬 Ask me about **Flutter - Node js**
 
 - 📫 How to reach me **isamullah.dev@gmail.com**
